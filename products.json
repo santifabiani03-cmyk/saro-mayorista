@@ -793,12 +793,29 @@
     ],
     "talles": [
       "S",
-      "L",
       "M",
+      "L",
       "XL",
       "XXL"
     ],
-    "noStock": [],
+    "noStock": [
+      {
+        "color": "Negro",
+        "talle": "L"
+      },
+      {
+        "color": "Negro",
+        "talle": "XL"
+      },
+      {
+        "color": "Negro",
+        "talle": "XXL"
+      },
+      {
+        "color": "LILA",
+        "talle": "L"
+      }
+    ],
     "emoji": "📦",
     "promos": [],
     "id": "p1786640582410",
@@ -811,7 +828,7 @@
         "Marino"
       ]
     },
-    "fechaActualizacion": "2026-08-14T13:06:35.743Z",
+    "fechaActualizacion": "2026-11-30T17:59:23.494Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786640534115.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/pollera-lycra-c-short-y-bolsillo-abertura-pierna-1786640746515.webp",
@@ -1283,7 +1300,7 @@
     "promos": [],
     "id": "p1786715805040",
     "fechaPublicacion": "2026-08-14T13:56:45.040Z",
-    "fechaActualizacion": "2026-11-19T18:35:44.263Z",
+    "fechaActualizacion": "2026-11-30T17:59:49.096Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715759694.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715762001.webp",
