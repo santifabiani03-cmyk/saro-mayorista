@@ -49,7 +49,12 @@
     "talles": [
       "Única"
     ],
-    "noStock": [],
+    "noStock": [
+      {
+        "color": "Negro",
+        "talle": "Única"
+      }
+    ],
     "emoji": "🎾",
     "promos": [
       {
@@ -59,14 +64,14 @@
     ],
     "id": "p1779452073976",
     "fechaPublicacion": "2026-05-22T12:14:33.976Z",
-    "visible": true,
-    "fechaActualizacion": "2026-10-01T00:43:01.832Z",
-    "imagenes": [
-      "/assets/imagen-1779451998087.webp"
-    ],
+    "visible": false,
+    "fechaActualizacion": "2026-11-30T18:09:21.574Z",
     "imagenVideo": "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/video-medias-algod-n-3-4-1791095565774.webp",
     "imagenVideoOrigen": "/assets/imagen-1779451998087.webp",
-    "sinStock": true
+    "sinStock": true,
+    "imagenes": [
+      "/assets/imagen-1779451998087.webp"
+    ]
   },
   {
     "nombre": "CUBRE GRIP PERFORADO C/RELIEVE ",
@@ -88,7 +93,12 @@
     "talles": [
       "Única"
     ],
-    "noStock": [],
+    "noStock": [
+      {
+        "color": "Naranja",
+        "talle": "Única"
+      }
+    ],
     "emoji": "🎾",
     "promos": [
       {
@@ -110,7 +120,7 @@
     ],
     "id": "p1779452132920",
     "fechaPublicacion": "2026-05-22T12:15:32.920Z",
-    "fechaActualizacion": "2026-11-19T18:21:52.712Z",
+    "fechaActualizacion": "2026-11-30T18:10:08.213Z",
     "visible": true,
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/cubre-grip-perforado-c-relieve-1779968166734.webp"
@@ -201,7 +211,7 @@
     "emoji": "📦",
     "promos": [],
     "id": "p1779495548570",
-    "visible": true,
+    "visible": false,
     "sinStock": false,
     "fechaPublicacion": "2026-05-22T21:19:26.000Z",
     "fechaActualizacion": "2026-11-19T17:59:28.584Z",
@@ -1300,7 +1310,7 @@
     "promos": [],
     "id": "p1786715805040",
     "fechaPublicacion": "2026-08-14T13:56:45.040Z",
-    "fechaActualizacion": "2026-11-30T17:59:49.096Z",
+    "fechaActualizacion": "2026-11-30T20:00:23.276Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715759694.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715762001.webp",
@@ -1836,7 +1846,6 @@
     "colores": [
       "Violeta",
       "Azul",
-      "Gris",
       "Celeste",
       "Negro"
     ],
@@ -1848,14 +1857,14 @@
     "promos": [],
     "id": "p1795028659432",
     "fechaPublicacion": "2026-11-18T19:04:19.433Z",
+    "fechaActualizacion": "2026-11-30T20:31:36.878Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795028627751.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795028632961.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795028635223.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/bolso-mediano-lona-1795111231524.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/bolso-mediano-lona-1795111351552.webp"
-    ],
-    "fechaActualizacion": "2026-11-19T18:02:40.205Z"
+    ]
   },
   {
     "nombre": "MUSCULOSA DRY ELAST. CLÁSICA ENTALLADA DAMA",
@@ -1968,6 +1977,10 @@
       {
         "color": "Violeta",
         "talle": "XL"
+      },
+      {
+        "color": "Coral",
+        "talle": "XL"
       }
     ],
     "emoji": "👕",
@@ -1980,12 +1993,12 @@
         "Rosa"
       ]
     },
+    "fechaActualizacion": "2026-11-30T20:42:01.433Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795025155417.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795025157880.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795025160370.webp"
-    ],
-    "fechaActualizacion": "2026-11-18T19:19:57.274Z"
+    ]
   },
   {
     "nombre": "BUZO LYCRA ESTAMPADO LIVIANO DAMA",
@@ -2152,11 +2165,11 @@
         "Bordó"
       ]
     },
+    "fechaActualizacion": "2026-11-30T20:23:25.611Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795025719567.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795025723962.webp"
-    ],
-    "fechaActualizacion": "2026-11-19T17:52:07.105Z"
+    ]
   },
   {
     "nombre": "SHORT CALZA VAPLEX C/BOLSILLO",
@@ -2748,7 +2761,12 @@
     "talles": [
       "Única"
     ],
-    "noStock": [],
+    "noStock": [
+      {
+        "color": "Negro",
+        "talle": "Única"
+      }
+    ],
     "emoji": "🩳",
     "promos": [
       {
@@ -2757,11 +2775,12 @@
       }
     ],
     "id": "p1795115112928",
+    "fechaPublicacion": "2026-11-19T19:05:12.929Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795114990268.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795115046297.webp"
     ],
-    "fechaPublicacion": "2026-11-19T19:05:12.929Z"
+    "fechaActualizacion": "2026-11-30T18:09:51.926Z"
   },
   {
     "nombre": "CALZA LYCRA LISA AL TOBILLO",
@@ -2866,15 +2885,20 @@
       {
         "color": "Negro",
         "talle": "L"
+      },
+      {
+        "color": "Negro",
+        "talle": "XL"
       }
     ],
     "emoji": "🩳",
     "promos": [],
     "id": "p1795804998058",
+    "fechaPublicacion": "2026-11-27T18:43:18.063Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795804889628.webp"
     ],
-    "fechaPublicacion": "2026-11-27T18:43:18.063Z"
+    "fechaActualizacion": "2026-11-30T20:17:05.872Z"
   },
   {
     "nombre": "TOALLA DE MANO MICROFIBRA SECADO RAPIDO",
