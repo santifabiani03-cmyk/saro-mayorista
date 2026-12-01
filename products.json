@@ -838,7 +838,7 @@
         "Marino"
       ]
     },
-    "fechaActualizacion": "2026-11-30T17:59:23.494Z",
+    "fechaActualizacion": "2026-11-30T20:57:27.011Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786640534115.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/pollera-lycra-c-short-y-bolsillo-abertura-pierna-1786640746515.webp",
@@ -881,7 +881,7 @@
       ]
     },
     "fechaPublicacion": "2026-08-13T17:04:35.695Z",
-    "fechaActualizacion": "2026-11-18T19:09:17.660Z",
+    "fechaActualizacion": "2026-11-30T20:57:12.779Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786640596225.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786640619728.webp"
@@ -1058,14 +1058,20 @@
       "XL",
       "XXL"
     ],
-    "noStock": [],
+    "noStock": [
+      {
+        "color": "Negro",
+        "talle": "L"
+      }
+    ],
     "emoji": "🩳",
     "promos": [],
     "id": "p1786715312225",
+    "fechaPublicacion": "2026-08-14T13:48:32.225Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715285779.webp"
     ],
-    "fechaPublicacion": "2026-08-14T13:48:32.225Z"
+    "fechaActualizacion": "2026-12-01T20:18:35.681Z"
   },
   {
     "nombre": "BUZO ENTRENAMIENTO LIVIANO DAMA ",
