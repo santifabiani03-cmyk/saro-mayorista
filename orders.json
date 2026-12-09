@@ -2510,5 +2510,61 @@
     ],
     "total": 1170500,
     "totalItems": 99
+  },
+  {
+    "id": "o1796830049283",
+    "fecha": "2026-12-09T15:27:29.297Z",
+    "items": [
+      {
+        "productId": "p1786625892440",
+        "nombre": "CARAMELERA NOAC LISA",
+        "precio": 58000,
+        "color": "MULTICOLOR",
+        "talle": "Única",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1779968140080",
+        "nombre": "Muñequera x par ",
+        "precio": 5500,
+        "color": "Negro",
+        "talle": "Única",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1779968140080",
+        "nombre": "Muñequera x par ",
+        "precio": 5500,
+        "color": "Azul",
+        "talle": "Única",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1795113210603",
+        "nombre": "TUBO SIUX x2u.",
+        "precio": 5500,
+        "color": "Amarillo Fluo",
+        "talle": "Única",
+        "cantidad": 2
+      },
+      {
+        "productId": "p1795111118851",
+        "nombre": "MANGA COMPRESION DIADORA",
+        "precio": 12500,
+        "color": "Negro",
+        "talle": "Única",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1795111118851",
+        "nombre": "MANGA COMPRESION DIADORA",
+        "precio": 12500,
+        "color": "Blanco",
+        "talle": "Única",
+        "cantidad": 1
+      }
+    ],
+    "total": 105000,
+    "totalItems": 7
   }
 ]
