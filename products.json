@@ -851,7 +851,7 @@
     "nombre": "POLLERA LYCRA C/SHORT y BOLSILLO CLÁSICA",
     "precio": 13500,
     "precioMinorista": 20500,
-    "descripcion": "Pollera de lycra clásica con short y bolsillo. En gris y negra con short lila.",
+    "descripcion": "Pollera de lycra clásica con short y bolsillo. En gris y negra con short lila.\n\nMedidas \nTalle S: Ancho 35cm - Largo 35cm \nTalle M: Ancho 37cm - Largo 37cm  \nTalle L: Ancho 39cm - Largo 39cm \nTalle XL: Ancho 41cm - Largo 41cm \nTalle XXL: Ancho 43cm - Largo 43cm",
     "tags": [],
     "categoria": "ropa",
     "genero": "",
@@ -882,7 +882,7 @@
       ]
     },
     "fechaPublicacion": "2026-08-13T17:04:35.695Z",
-    "fechaActualizacion": "2026-11-30T20:57:12.779Z",
+    "fechaActualizacion": "2026-12-14T11:48:14.166Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786640596225.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786640619728.webp"
@@ -1277,7 +1277,7 @@
     "nombre": "REMERA DRY ELAST. MULTIPUNTO CAB.",
     "precio": 13500,
     "precioMinorista": 21000,
-    "descripcion": "Remera dry elastizada multipunto para hombre, en negro, gris, azul, rojo y verde. La tela dry seca rápido y estira con el movimiento.",
+    "descripcion": "Remera dry elastizada multipunto para hombre, en negro, gris, azul, rojo y verde. La tela dry seca rápido y estira con el movimiento.\n\nMedidas remeras dry elast. cab. lisas y combinadas. \nTalle S: Ancho 52cm // Largo 66cm \nTalle M: Ancho 54cm // Largo 69cm \nTalle L: Ancho 56cm // Largo 72cm \nTalle XL: Ancho  60cm // Largo 75cm \nTalle XXL: Ancho 62cm // Largo 78cm",
     "tags": [
       "destacado"
     ],
@@ -1318,7 +1318,7 @@
     "promos": [],
     "id": "p1786715805040",
     "fechaPublicacion": "2026-08-14T13:56:45.040Z",
-    "fechaActualizacion": "2026-11-30T20:00:23.276Z",
+    "fechaActualizacion": "2026-12-14T11:44:19.561Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715759694.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715762001.webp",
@@ -1948,7 +1948,7 @@
     "nombre": "REMERA DRY FIT LIVIANO ENTALLADA DAMA",
     "precio": 11500,
     "precioMinorista": 17000,
-    "descripcion": "Remera dry fit liviana entallada para dama en fucsia, violeta y coral. Manga corta, cuello redondo y tela con textura; talles S a XL.",
+    "descripcion": "Remera dry fit liviana entallada para dama en fucsia, violeta y coral. Manga corta, cuello redondo y tela con textura; talles S a XL.\n\n\nMedidas REMERA DRY ELAST. ENTALLADA DAMA CUADRADITOS. \nTalle S: 42cm ancho // largo 58cm\nTalle M: 44cm ancho // largo 61cm \nTalle L: 46cm ancho // largo 64cm \nTalle XL: 48cm ancho // largo 66cm",
     "tags": [],
     "categoria": "ropa",
     "genero": "femenino",
@@ -1988,7 +1988,7 @@
         "Rosa"
       ]
     },
-    "fechaActualizacion": "2026-11-30T20:42:01.433Z",
+    "fechaActualizacion": "2026-12-14T11:44:48.924Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795025155417.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795025157880.webp",
@@ -2234,7 +2234,7 @@
     "id": "p1795029331559",
     "fechaPublicacion": "2026-11-18T19:15:31.551Z",
     "visible": true,
-    "fechaActualizacion": "2026-11-19T18:06:51.203Z",
+    "fechaActualizacion": "2026-12-14T11:43:10.355Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795026466543.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795026469109.webp",
@@ -2378,7 +2378,7 @@
     "nombre": "JOGGER MICROFIBRA ELAST SEMIRECTO C/REGULABLE",
     "precio": 17500,
     "precioMinorista": 25500,
-    "descripcion": "",
+    "descripcion": "Medidas Jogger microfibra elast. SEMIRECTO cab. \nTalle M: ancho 53cm // largo 103cm \nTalle L: ancho 55cm // largo 105cm \nTalle XL: ancho 57cm // largo 107cm \nTalle XXL: ancho 59cm // largo 110cm",
     "tags": [
       "nuevo"
     ],
@@ -2399,7 +2399,7 @@
     "promos": [],
     "id": "p1795111468892",
     "fechaPublicacion": "2026-11-19T18:04:28.892Z",
-    "fechaActualizacion": "2026-11-19T18:06:12.649Z",
+    "fechaActualizacion": "2026-12-14T11:43:48.632Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/jogger-microfibra-elast-semirecto-c-regulable-1795111421643.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/jogger-microfibra-elast-semirecto-c-regulable-1795111434258.webp"
