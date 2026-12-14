@@ -788,6 +788,7 @@
   {
     "nombre": "POLLERA LYCRA C/SHORT y BOLSILLO ABERTURA PIERNA ",
     "precio": 13500,
+    "precioMinorista": 20500,
     "descripcion": "Pollera de lycra con short y bolsillo, con abertura en la pierna, para mujer. En negro, lila, azul y short azul aero.",
     "tags": [
       "destacado"
@@ -838,7 +839,7 @@
         "Marino"
       ]
     },
-    "fechaActualizacion": "2026-11-30T20:57:27.011Z",
+    "fechaActualizacion": "2026-12-01T20:25:41.218Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786640534115.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/pollera-lycra-c-short-y-bolsillo-abertura-pierna-1786640746515.webp",
@@ -1041,6 +1042,7 @@
   {
     "nombre": "SHORT CON CALZA CABALLERO ",
     "precio": 14500,
+    "precioMinorista": 21000,
     "descripcion": "Short con calza para hombre, en negro. La calza interna acompaña el movimiento y suma cobertura.",
     "tags": [
       "destacado"
@@ -1068,10 +1070,10 @@
     "promos": [],
     "id": "p1786715312225",
     "fechaPublicacion": "2026-08-14T13:48:32.225Z",
+    "fechaActualizacion": "2026-12-01T20:23:42.547Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715285779.webp"
-    ],
-    "fechaActualizacion": "2026-12-01T20:18:35.681Z"
+    ]
   },
   {
     "nombre": "BUZO ENTRENAMIENTO LIVIANO DAMA ",
@@ -1800,9 +1802,7 @@
     "precio": 12000,
     "precioMinorista": 20000,
     "descripcion": "Remera dry elastizada multipunto con transparencia para mujer, en verde, lavanda y celeste. Detalle de transparencia y secado rápido.",
-    "tags": [
-      "nuevo"
-    ],
+    "tags": [],
     "categoria": "ropa",
     "genero": "femenino",
     "parteCuerpo": "torso",
@@ -1833,12 +1833,12 @@
       ]
     },
     "fechaPublicacion": "2026-10-23T12:43:04.677Z",
+    "fechaActualizacion": "2026-12-01T20:20:50.591Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1792759307212.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1792759310081.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1792759312222.webp"
-    ],
-    "fechaActualizacion": "2026-11-18T19:02:39.465Z"
+    ]
   },
   {
     "nombre": "BOLSO MEDIANO LONA ",
@@ -1926,33 +1926,22 @@
     "parteCuerpo": "torso",
     "colores": [
       "Negro",
-      "Violeta",
-      "Marino"
+      "Violeta"
     ],
     "talles": [
       "S/M",
       "L/XL"
     ],
-    "noStock": [
-      {
-        "color": "Marino",
-        "talle": "S/M"
-      },
-      {
-        "color": "Marino",
-        "talle": "L/XL"
-      }
-    ],
+    "noStock": [],
     "emoji": "👕",
     "promos": [],
     "id": "p1795029331552",
     "fechaPublicacion": "2026-11-18T19:15:31.551Z",
     "visible": true,
-    "fechaActualizacion": "2026-11-27T18:12:39.570Z",
+    "fechaActualizacion": "2026-12-14T11:42:22.898Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795024953796.webp",
-      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795024956187.webp",
-      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795024959509.webp"
+      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795024956187.webp"
     ]
   },
   {
@@ -2171,7 +2160,7 @@
         "Bordó"
       ]
     },
-    "fechaActualizacion": "2026-11-30T20:23:25.611Z",
+    "fechaActualizacion": "2026-12-02T19:15:14.624Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795025719567.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795025723962.webp"
@@ -2210,7 +2199,7 @@
     "id": "p1795029331558",
     "fechaPublicacion": "2026-11-18T19:15:31.551Z",
     "visible": true,
-    "fechaActualizacion": "2026-11-27T18:14:01.757Z",
+    "fechaActualizacion": "2026-12-02T19:50:03.525Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795026281317.webp"
     ]
@@ -2382,7 +2371,8 @@
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795111078119.webp"
     ],
-    "fechaPublicacion": "2026-11-19T17:58:38.851Z"
+    "fechaPublicacion": "2026-11-19T17:58:38.851Z",
+    "visible": false
   },
   {
     "nombre": "JOGGER MICROFIBRA ELAST SEMIRECTO C/REGULABLE",
