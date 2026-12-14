@@ -2961,5 +2961,46 @@
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/toalla-de-mano-microfibra-secado-rapido-1795806153904.webp"
     ],
     "fechaActualizacion": "2026-11-27T19:06:48.044Z"
+  },
+  {
+    "nombre": "SHORT CALZA LYCRA MORLEY DAMA",
+    "precio": 8300,
+    "precioMinorista": 13000,
+    "descripcion": "",
+    "tags": [
+      "nuevo"
+    ],
+    "categoria": "",
+    "genero": "",
+    "parteCuerpo": "",
+    "colores": [
+      "Verde",
+      "Negro",
+      "Azul",
+      "Chocolate"
+    ],
+    "talles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "noStock": [],
+    "emoji": "📦",
+    "promos": [],
+    "id": "p1797288076281",
+    "imagenes": [
+      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1797287993996.webp",
+      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1797287996101.webp",
+      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1797287998985.webp",
+      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1797288000969.webp"
+    ],
+    "colorDefs": {
+      "Chocolate": [
+        "Bordó"
+      ]
+    },
+    "fechaPublicacion": "2026-12-14T22:41:16.281Z"
   }
 ]
