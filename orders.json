@@ -2566,5 +2566,37 @@
     ],
     "total": 105000,
     "totalItems": 7
+  },
+  {
+    "id": "o1797272302930",
+    "fecha": "2026-12-14T18:18:22.930Z",
+    "items": [
+      {
+        "productId": "p1795029331552",
+        "nombre": "MUSCULOSA DRY ELAST. ESPALDA CRUZADA DAMA",
+        "precio": 19000,
+        "color": "Negro",
+        "talle": "L/XL",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1795029331551",
+        "nombre": "MUSCULOSA DRY ELAST. CLÁSICA ENTALLADA DAMA",
+        "precio": 16000,
+        "color": "Gris",
+        "talle": "XL",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1786712282456",
+        "nombre": "SHORT C/CALZA DRY ELASTIZADO DAMA",
+        "precio": 18500,
+        "color": "Negro",
+        "talle": "XXL",
+        "cantidad": 1
+      }
+    ],
+    "total": 53500,
+    "totalItems": 3
   }
 ]
