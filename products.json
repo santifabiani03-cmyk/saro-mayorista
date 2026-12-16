@@ -1312,13 +1312,29 @@
       {
         "color": "Negro",
         "talle": "M"
+      },
+      {
+        "color": "Gris",
+        "talle": "M"
+      },
+      {
+        "color": "Azul",
+        "talle": "XL"
+      },
+      {
+        "color": "Rojo",
+        "talle": "L"
+      },
+      {
+        "color": "Rojo",
+        "talle": "M"
       }
     ],
     "emoji": "👕",
     "promos": [],
     "id": "p1786715805040",
     "fechaPublicacion": "2026-08-14T13:56:45.040Z",
-    "fechaActualizacion": "2026-12-14T11:44:19.561Z",
+    "fechaActualizacion": "2026-12-16T18:54:30.311Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715759694.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/master/public/assets/imagen-1786715762001.webp",
@@ -3002,5 +3018,39 @@
       ]
     },
     "fechaPublicacion": "2026-12-14T22:41:16.281Z"
+  },
+  {
+    "nombre": "BIKER LYCRA MORLEY DAMA ",
+    "precio": 9000,
+    "precioMinorista": 14000,
+    "descripcion": "",
+    "tags": [
+      "nuevo"
+    ],
+    "categoria": "ropa",
+    "genero": "femenino",
+    "parteCuerpo": "piernas",
+    "colores": [
+      "Negro",
+      "Azul Lavanda",
+      "Malbec"
+    ],
+    "talles": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "noStock": [],
+    "emoji": "🩳",
+    "promos": [],
+    "id": "p1797288491438",
+    "imagenes": [
+      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1797288308964.webp",
+      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1797288311077.webp",
+      "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1797288313023.webp"
+    ],
+    "fechaPublicacion": "2026-12-14T22:48:11.438Z"
   }
 ]
