@@ -1802,16 +1802,20 @@
       {
         "color": "Negro",
         "talle": "XXL"
+      },
+      {
+        "color": "Negro",
+        "talle": "M"
       }
     ],
     "emoji": "🩳",
     "promos": [],
     "id": "p1792758909719",
     "fechaPublicacion": "2026-10-23T12:35:09.719Z",
+    "fechaActualizacion": "2026-12-16T18:55:49.794Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1792758868161.webp"
-    ],
-    "fechaActualizacion": "2026-11-27T18:13:05.930Z"
+    ]
   },
   {
     "nombre": "REMERA DRY ELAST MULTIPUNTO C/TRANSPARENCIA DAMA ",
@@ -2687,7 +2691,7 @@
       ]
     },
     "fechaPublicacion": "2026-11-19T18:51:05.980Z",
-    "fechaActualizacion": "2026-11-24T17:53:53.342Z",
+    "fechaActualizacion": "2026-12-16T18:54:59.129Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795114104205.webp",
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795114102046.webp",
