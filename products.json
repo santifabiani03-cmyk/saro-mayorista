@@ -2216,6 +2216,10 @@
       {
         "color": "Negro",
         "talle": "XXL"
+      },
+      {
+        "color": "Negro",
+        "talle": "M"
       }
     ],
     "emoji": "🩳",
@@ -2223,7 +2227,7 @@
     "id": "p1795029331558",
     "fechaPublicacion": "2026-11-18T19:15:31.551Z",
     "visible": true,
-    "fechaActualizacion": "2026-12-02T19:50:03.525Z",
+    "fechaActualizacion": "2026-12-16T19:51:05.667Z",
     "imagenes": [
       "https://raw.githubusercontent.com/santifabiani03-cmyk/saro-mayorista/datos/fotos/imagen-1795026281317.webp"
     ]
