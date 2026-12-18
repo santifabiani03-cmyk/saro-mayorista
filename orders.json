@@ -2638,5 +2638,21 @@
     ],
     "total": 68000,
     "totalItems": 4
+  },
+  {
+    "id": "o1797558414225",
+    "fecha": "2026-12-18T01:46:54.225Z",
+    "items": [
+      {
+        "productId": "p1780084771974",
+        "nombre": "Saro Radian Pro Carbono",
+        "precio": 170000,
+        "color": "Rojo",
+        "talle": "Única",
+        "cantidad": 1
+      }
+    ],
+    "total": 170000,
+    "totalItems": 1
   }
 ]
