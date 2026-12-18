@@ -2654,5 +2654,77 @@
     ],
     "total": 170000,
     "totalItems": 1
+  },
+  {
+    "id": "o1797614972584",
+    "fecha": "2026-12-18T17:29:32.584Z",
+    "items": [
+      {
+        "productId": "p1795029331556",
+        "nombre": "REMERA DRY ELAST. MULTIPUNTO CAB. FRANJA",
+        "precio": 21500,
+        "color": "Rojo/Negro",
+        "talle": "XL",
+        "cantidad": 1
+      },
+      {
+        "productId": "p10",
+        "nombre": "Tubo pelotas NOAC x2u. ",
+        "precio": 7800,
+        "color": "Amarillo",
+        "talle": "Única",
+        "cantidad": 2
+      },
+      {
+        "productId": "p1795029331551",
+        "nombre": "MUSCULOSA DRY ELAST. CLÁSICA ENTALLADA DAMA",
+        "precio": 16000,
+        "color": "Negro",
+        "talle": "XL",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1795029331555",
+        "nombre": "SHORT DRY ELAST. CAB.",
+        "precio": 17000,
+        "color": "Negro/Celeste",
+        "talle": "XL",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1795029331562",
+        "nombre": "CAMPERA MICROFIBRA ELAST. IMPORTADA DAMA",
+        "precio": 32000,
+        "color": "Verde agua",
+        "talle": "XXL",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1795114865464",
+        "nombre": "TOP LYCRA CLASICO ",
+        "precio": 13500,
+        "color": "Negro",
+        "talle": "L",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1795111468892",
+        "nombre": "JOGGER MICROFIBRA ELAST SEMIRECTO C/REGULABLE",
+        "precio": 25500,
+        "color": "Negro",
+        "talle": "XXL",
+        "cantidad": 1
+      },
+      {
+        "productId": "p1797288491438",
+        "nombre": "BIKER LYCRA MORLEY DAMA ",
+        "precio": 14000,
+        "color": "Negro",
+        "talle": "XXL",
+        "cantidad": 1
+      }
+    ],
+    "total": 155100,
+    "totalItems": 9
   }
 ]
